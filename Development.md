@@ -1,6 +1,6 @@
 # 开发说明
 
-本页面向希望在本地阅读、构建或测试 DouGrid 的开发者。
+本页面向希望在本地阅读、构建或测试 QiaoGrid 的开发者。
 
 ## 技术栈
 
@@ -58,6 +58,6 @@ app/build/outputs/apk/debug/app-debug.apk
 
 提交代码或使用项目前，请阅读：
 
-- [README](https://github.com/xiaoxuesheng123467/DouGrid#readme)
-- [THIRD_PARTY_NOTICES.md](https://github.com/xiaoxuesheng123467/DouGrid/blob/main/THIRD_PARTY_NOTICES.md)
-- [GitHub Issues](https://github.com/xiaoxuesheng123467/DouGrid/issues)
+- [README](https://github.com/xiaoxuesheng123467/QiaoGrid#readme)
+- [THIRD_PARTY_NOTICES.md](https://github.com/xiaoxuesheng123467/QiaoGrid/blob/main/THIRD_PARTY_NOTICES.md)
+- [GitHub Issues](https://github.com/xiaoxuesheng123467/QiaoGrid/issues)

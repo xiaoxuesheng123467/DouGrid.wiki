@@ -1,6 +1,6 @@
 # 快速开始
 
-本页介绍如何安装豆格、创建第一个项目，以及开始制作前应该了解的事项。
+本页介绍如何安装乔格、创建第一个项目，以及开始制作前应该了解的事项。
 
 ## 1. 安装要求
 
@@ -12,10 +12,10 @@
 
 推荐从以下两个官方入口下载：
 
-- [GitHub 最新版本](https://github.com/xiaoxuesheng123467/DouGrid/releases/latest)
-- [豆格产品页](https://shuogewudi.pages.dev/dougrid-app)
+- [GitHub 最新版本](https://github.com/xiaoxuesheng123467/QiaoGrid/releases/latest)
+- [乔格产品页](https://shuogewudi.pages.dev/qiaogrid-app)
 
-当前版本的安装文件名为 `DouGrid-v2.0.1.apk`。
+当前版本的安装文件名为 `QiaoGrid-v2.0.2.apk`。
 
 从浏览器安装 APK 时，Android 可能要求临时允许该浏览器“安装未知应用”。安装完成后，可以在系统设置中关闭这项授权。
 
@@ -36,7 +36,7 @@
 
 ## 4. 创建第一个项目
 
-1. 打开豆格，完成首次启动教程。
+1. 打开乔格，完成首次启动教程。
 2. 在作品库中选择“导入图片”，或从原创模板开始。
 3. 选择照片或像素图转换模式。
 4. 框选需要保留的主体区域。

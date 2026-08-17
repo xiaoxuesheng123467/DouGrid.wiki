@@ -1,8 +1,8 @@
 # 编辑与跟做
 
-生成图纸后，豆格会进入可编辑的拼豆网格。你可以修正自动转换结果，也可以从空白项目开始手动画图。
+生成图纸后，乔格会进入可编辑的拼豆网格。你可以修正自动转换结果，也可以从空白项目开始手动画图。
 
-![豆格图纸编辑器](https://raw.githubusercontent.com/xiaoxuesheng123467/DouGrid/main/docs/screenshots/editor.webp)
+![乔格图纸编辑器](https://raw.githubusercontent.com/xiaoxuesheng123467/QiaoGrid/main/docs/screenshots/editor.webp)
 
 ## 编辑工具
 
@@ -25,11 +25,11 @@
 
 ## 实体板尺寸
 
-豆格支持 8–64 的自定义实体板尺寸。图纸超过单板范围时会自动划分为多个板区，跟做页面可以逐板显示和记录完成状态。
+乔格支持 8–64 的自定义实体板尺寸。图纸超过单板范围时会自动划分为多个板区，跟做页面可以逐板显示和记录完成状态。
 
 ## 分板跟做
 
-![豆格分板跟做](https://raw.githubusercontent.com/xiaoxuesheng123467/DouGrid/main/docs/screenshots/craft.webp)
+![乔格分板跟做](https://raw.githubusercontent.com/xiaoxuesheng123467/QiaoGrid/main/docs/screenshots/craft.webp)
 
 跟做页面支持：
 

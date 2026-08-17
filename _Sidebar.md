@@ -1,4 +1,4 @@
-## 豆格 Wiki
+## 乔格 Wiki
 
 - [首页](Home)
 - [快速开始](Getting-Started)
@@ -11,7 +11,7 @@
 
 ---
 
-- [下载最新版](https://github.com/xiaoxuesheng123467/DouGrid/releases/latest)
-- [产品页](https://shuogewudi.pages.dev/dougrid-app)
-- [提交问题](https://github.com/xiaoxuesheng123467/DouGrid/issues)
-- [⭐ Star](https://github.com/xiaoxuesheng123467/DouGrid)
+- [下载最新版](https://github.com/xiaoxuesheng123467/QiaoGrid/releases/latest)
+- [产品页](https://shuogewudi.pages.dev/qiaogrid-app)
+- [提交问题](https://github.com/xiaoxuesheng123467/QiaoGrid/issues)
+- [⭐ Star](https://github.com/xiaoxuesheng123467/QiaoGrid)

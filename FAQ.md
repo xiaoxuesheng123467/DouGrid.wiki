@@ -4,7 +4,7 @@
 
 2.0.0 以前的签名密钥已经无法找回。Android 只允许相同包名、相同签名的应用覆盖安装，因此需要先从旧版导出项目，卸载旧版，再安装 2.x。
 
-## 豆格需要联网或登录吗？
+## 乔格需要联网或登录吗？
 
 不需要。应用不申请网络权限，图片转换、项目保存、库存和导出均在本机完成。
 
@@ -50,9 +50,9 @@
 
 ## 如何报告问题？
 
-前往 [GitHub Issues](https://github.com/xiaoxuesheng123467/DouGrid/issues) 创建问题。建议附上：
+前往 [GitHub Issues](https://github.com/xiaoxuesheng123467/QiaoGrid/issues) 创建问题。建议附上：
 
-- 豆格版本
+- 乔格版本
 - Android 版本和设备型号
 - 可重复的操作步骤
 - 预期结果与实际结果
